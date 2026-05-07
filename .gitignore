@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+.npm
+
+# Environment files - لا ترفع هذه الملفات أبدًا
+.env
+.env.local
+.env.production
+.env.development
+
+# Build output
+frontend/build/
+frontend/.cache/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Uploads
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Coverage
+coverage/
+
+# Misc
+*.zip
